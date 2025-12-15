@@ -9,7 +9,7 @@ import { createOrder, fetchClothPrice, toOrderCreatePayLoad } from './services/O
 
 
 const OrderEntry = () => {
-    const navigate = useNavigate();
+    // const navigate = useNavigate();
     const [customerPhone, setCustomerPhone] = useState('');
     const [selectedClothType, setSelectedClothType] = useState<ClothType | null>(null);
     const [quantity, setQuantity] = useState(1);
